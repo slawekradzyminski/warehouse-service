@@ -1,5 +1,8 @@
 # warehouse-service
 
+> [!IMPORTANT]
+> **Migrated to Rust.** Since 30 November 2026 [Awesome LocalStack](https://github.com/slawekradzyminski/awesome-localstack) runs the Rust port [warehouse-service-rs](https://github.com/slawekradzyminski/warehouse-service-rs) (image `slawekradzyminski/warehouse-service-rs`) instead of this service. This Java repository is no longer developed; 1.8.1 is its last release.
+
 Warehouse fulfilment for the Awesome Testing stack: shipments, returns (RMA),
 suppliers, purchase orders and, since 1.6.0, the stock ledger. Extracted from
 `test-secure-backend`; the backend keeps users, JWT issuance, the product
