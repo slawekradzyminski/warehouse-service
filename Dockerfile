@@ -28,7 +28,7 @@ RUN --mount=type=cache,target=/root/.m2 MAVEN_OPTS="-Xmx384m" env $(env | sed -n
     && cp target/warehouse-service /workspace/warehouse-service
 
 # Small glibc base that keeps bash, so the Compose healthcheck can use /dev/tcp.
-FROM debian:trixie-slim@sha256:a72b4433de1cf7d6bae0c4cee74d0547f58601a643b3375f070c51600d63b6b2
+FROM debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
 RUN groupadd --system --gid 10001 warehouse \
     && useradd --system --uid 10001 --gid warehouse --no-create-home --shell /usr/sbin/nologin warehouse
 WORKDIR /app
